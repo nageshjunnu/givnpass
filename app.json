@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "GivNpass",
+    "slug": "givnpass",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "givnpass",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "jsEngine": "hermes",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "in.givnpass.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Allow GivNpass to show nearby Hyderabad community signals and distance on the Radar.",
+        "NSFaceIDUsageDescription": "Use Face ID to protect your GivNpass wallet and quick actions.",
+        "NSPhotoLibraryUsageDescription": "Attach photos or videos when creating a community signal.",
+        "NSCameraUsageDescription": "Capture photos or videos for neighborhood signals."
+      }
+    },
+    "android": {
+      "package": "in.givnpass.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT",
+        "CAMERA",
+        "READ_MEDIA_IMAGES",
+        "READ_MEDIA_VIDEO"
+      ],
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "givnpass",
+              "host": "*"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "plugins": [
+      "expo-secure-store",
+      "expo-local-authentication",
+      "expo-location",
+      "expo-image-picker",
+      "expo-notifications",
+      "expo-asset",
+      "expo-video"
+    ]
+  }
+}

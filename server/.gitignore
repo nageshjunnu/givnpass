@@ -1,0 +1,5 @@
+node_modules/
+data/.JWT*
+data/uploads/
+data/quarantine/
+.env

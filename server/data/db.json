@@ -1,0 +1,1769 @@
+{
+  "users": [
+    {
+      "id": "u-pravallika",
+      "name": "Pravallika Damaraju",
+      "username": "pravallika.hyd",
+      "mobile": "9849011001",
+      "passwordHash": "c01d4ac12a48c10afd89d85fa502e77c:1d3bf37258ee55b773113fe27433ac03aa6a55c17e8e1f52429366dd295bfc35007fec04f9c99776fd6bcb634591aef94829a892560cee00116b8b3e2fd1d023",
+      "role": "trusted",
+      "zone": "Jubilee Hills",
+      "areas": [
+        "Jubilee Hills",
+        "Madhapur"
+      ],
+      "radiusKm": 5,
+      "interests": [
+        "Food",
+        "Events",
+        "Alerts"
+      ],
+      "bio": "Hosting Durgam Cheruvu sunset sketch walks & Road No. 36 filter coffee jams.",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=400&q=80",
+      "followers": [
+        "u-annabatula",
+        "u-arjun"
+      ],
+      "following": [
+        "u-taraka",
+        "u-rohit"
+      ],
+      "blockedIds": [],
+      "mutedIds": [],
+      "privateAccount": false,
+      "presenceOptIn": true,
+      "online": true,
+      "lat": 17.4339,
+      "lng": 78.4092,
+      "walletCredits": 820,
+      "dailyPointsEarned": 40,
+      "dailyPointsDate": "2026-12-14",
+      "claimedPerks": [],
+      "walletActivity": [
+        {
+          "id": "wa-1",
+          "label": "Verified Road No. 36 Sketch Signal",
+          "delta": 40,
+          "createdAt": 1797228313107
+        }
+      ],
+      "notificationPrefs": {
+        "alerts": true,
+        "events": true,
+        "deals": true,
+        "messages": true,
+        "digest": false,
+        "quietHoursEnabled": false,
+        "quietStart": "23:00",
+        "quietEnd": "07:00"
+      },
+      "devices": [],
+      "status": "active",
+      "warnings": 0,
+      "createdAt": 1794643513107
+    },
+    {
+      "id": "u-annabatula",
+      "name": "Annabatula Keshav",
+      "username": "keshav.metro",
+      "mobile": "9849011002",
+      "passwordHash": "c01d4ac12a48c10afd89d85fa502e77c:1d3bf37258ee55b773113fe27433ac03aa6a55c17e8e1f52429366dd295bfc35007fec04f9c99776fd6bcb634591aef94829a892560cee00116b8b3e2fd1d023",
+      "role": "trusted",
+      "zone": "Hitech City",
+      "areas": [
+        "Hitech City",
+        "Gachibowli"
+      ],
+      "radiusKm": 5,
+      "interests": [
+        "Transit",
+        "Alerts"
+      ],
+      "bio": "Live Raidurg–Ameerpet Metro headways, electric feeder shuttles, and ORR traffic updates.",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+      "followers": [
+        "u-pravallika"
+      ],
+      "following": [
+        "u-arjun"
+      ],
+      "blockedIds": [],
+      "mutedIds": [],
+      "privateAccount": false,
+      "presenceOptIn": true,
+      "online": true,
+      "lat": 17.4448,
+      "lng": 78.3789,
+      "walletCredits": 910,
+      "dailyPointsEarned": 25,
+      "dailyPointsDate": "2026-12-14",
+      "claimedPerks": [],
+      "walletActivity": [],
+      "notificationPrefs": {
+        "alerts": true,
+        "events": true,
+        "deals": false,
+        "messages": true,
+        "digest": true,
+        "quietHoursEnabled": false,
+        "quietStart": "23:00",
+        "quietEnd": "07:00"
+      },
+      "devices": [],
+      "status": "active",
+      "warnings": 0,
+      "createdAt": 1794816313107
+    },
+    {
+      "id": "u-taraka",
+      "name": "Taraka Vamsi",
+      "username": "taraka.vlogs",
+      "mobile": "9849011003",
+      "passwordHash": "c01d4ac12a48c10afd89d85fa502e77c:1d3bf37258ee55b773113fe27433ac03aa6a55c17e8e1f52429366dd295bfc35007fec04f9c99776fd6bcb634591aef94829a892560cee00116b8b3e2fd1d023",
+      "role": "user",
+      "zone": "Banjara Hills",
+      "areas": [
+        "Banjara Hills",
+        "Jubilee Hills"
+      ],
+      "radiusKm": 5,
+      "interests": [
+        "Food",
+        "Deals"
+      ],
+      "bio": "Chasing late-night Irani chai, crisp Osmania biscuits, and Deccan heritage trails.",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
+      "followers": [
+        "u-pravallika",
+        "u-divya"
+      ],
+      "following": [
+        "u-pravallika"
+      ],
+      "blockedIds": [],
+      "mutedIds": [],
+      "privateAccount": false,
+      "presenceOptIn": true,
+      "online": true,
+      "lat": 17.4171,
+      "lng": 78.4319,
+      "walletCredits": 540,
+      "dailyPointsEarned": 0,
+      "dailyPointsDate": "2026-12-14",
+      "claimedPerks": [],
+      "walletActivity": [],
+      "notificationPrefs": {
+        "alerts": true,
+        "events": true,
+        "deals": true,
+        "messages": true,
+        "digest": false,
+        "quietHoursEnabled": false,
+        "quietStart": "23:00",
+        "quietEnd": "07:00"
+      },
+      "devices": [],
+      "status": "active",
+      "warnings": 0,
+      "createdAt": 1795075513107
+    },
+    {
+      "id": "u-arjun",
+      "name": "Arjun Reddy",
+      "username": "arjun.builds",
+      "mobile": "9849011004",
+      "passwordHash": "c01d4ac12a48c10afd89d85fa502e77c:1d3bf37258ee55b773113fe27433ac03aa6a55c17e8e1f52429366dd295bfc35007fec04f9c99776fd6bcb634591aef94829a892560cee00116b8b3e2fd1d023",
+      "role": "admin",
+      "zone": "Gachibowli",
+      "areas": [
+        "Gachibowli",
+        "Kondapur"
+      ],
+      "radiusKm": 10,
+      "interests": [
+        "Events",
+        "Help",
+        "Transit"
+      ],
+      "bio": "Product Builder · Financial District. Running late-night AI prototype tables and coffee sprints.",
+      "avatar": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80",
+      "followers": [
+        "u-annabatula"
+      ],
+      "following": [
+        "u-pravallika",
+        "u-annabatula",
+        "u-1797869735329"
+      ],
+      "blockedIds": [],
+      "mutedIds": [],
+      "privateAccount": false,
+      "presenceOptIn": true,
+      "online": true,
+      "lat": 17.4418,
+      "lng": 78.3511,
+      "walletCredits": 775,
+      "dailyPointsEarned": 25,
+      "dailyPointsDate": "2026-12-21",
+      "claimedPerks": [],
+      "walletActivity": [
+        {
+          "id": "wa-1797869736399",
+          "label": "Signal in Gachibowli",
+          "delta": 25,
+          "createdAt": 1797869736399
+        },
+        {
+          "id": "wa-1797747746838",
+          "label": "Confirmed: Quick Neighbor Assistance Needed",
+          "delta": 15,
+          "createdAt": 1797747746838
+        },
+        {
+          "id": "wa-1797747740127",
+          "label": "Signal in Gachibowli",
+          "delta": 25,
+          "createdAt": 1797747740127
+        },
+        {
+          "id": "wa-1797747188094",
+          "label": "Signal in Gachibowli",
+          "delta": 25,
+          "createdAt": 1797747188094
+        },
+        {
+          "id": "wa-1797745918435",
+          "label": "Confirmed: From my last trip out of the cit",
+          "delta": 15,
+          "createdAt": 1797745918435
+        },
+        {
+          "id": "wa-1797744963010",
+          "label": "Confirmed: Acoustic night, no backing track",
+          "delta": 15,
+          "createdAt": 1797744963010
+        },
+        {
+          "id": "wa-1797249135173",
+          "label": "Confirmed: Scheduled Water Line Maintenance",
+          "delta": 15,
+          "createdAt": 1797249135173
+        },
+        {
+          "id": "wa-a1",
+          "label": "Verified Road No. 36 Chai Signal",
+          "delta": 40,
+          "createdAt": 1797224713107
+        },
+        {
+          "id": "wa-a2",
+          "label": "Metro Feeder Headway Check-in",
+          "delta": 25,
+          "createdAt": 1797163513107
+        }
+      ],
+      "notificationPrefs": {
+        "alerts": true,
+        "events": true,
+        "deals": true,
+        "messages": true,
+        "digest": false,
+        "quietHoursEnabled": true,
+        "quietStart": "23:00",
+        "quietEnd": "07:00"
+      },
+      "devices": [
+        {
+          "id": "dev-268f196e0696",
+          "name": "ANDROID GivNpass App",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWFyanVuIiwiZGV2aWNlSWQiOiJkZXYtMjY4ZjE5NmUwNjk2IiwidHlwZSI6InJlZnJlc2giLCJpYXQiOjE3OTcyNDkxMTcsImV4cCI6MTc5OTg0MTExN30.Rzz78JGdDsQUquPyz64w5J1PuIt_KUFr1AA6y8Oi5vc",
+          "lastActiveAt": 1797249117045
+        },
+        {
+          "id": "dev-fcdae31f7883",
+          "name": "ANDROID GivNpass App",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWFyanVuIiwiZGV2aWNlSWQiOiJkZXYtZmNkYWUzMWY3ODgzIiwidHlwZSI6InJlZnJlc2giLCJpYXQiOjE3OTc3NDM1NjksImV4cCI6MTgwMDMzNTU2OX0.PdgyyxPr4jxHrBYzxO5tY6lqXMNwpt1slgoqerZNFWQ",
+          "lastActiveAt": 1797743569885
+        },
+        {
+          "id": "dev-fb6762ae5b3e",
+          "name": "WEB GivNpass App",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWFyanVuIiwiZGV2aWNlSWQiOiJkZXYtZmI2NzYyYWU1YjNlIiwidHlwZSI6InJlZnJlc2giLCJpYXQiOjE3OTc3NDQ3OTIsImV4cCI6MTgwMDMzNjc5Mn0.SncLGmDt0aSnGUJUM6OH_3_NtOudbyK_VtuniVdAMGU",
+          "lastActiveAt": 1797744792452
+        },
+        {
+          "id": "dev-0332fbd9b896",
+          "name": "ANDROID GivNpass App",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWFyanVuIiwiZGV2aWNlSWQiOiJkZXYtMDMzMmZiZDliODk2IiwidHlwZSI6InJlZnJlc2giLCJpYXQiOjE3OTc3NDU0NzgsImV4cCI6MTgwMDMzNzQ3OH0.LNQYaWp9vJa48uzv2wFTsIdD6Mdt8qFVIlcpJEV9c-I",
+          "lastActiveAt": 1797745478201
+        },
+        {
+          "id": "dev-ca61ddd5fada",
+          "name": "ANDROID GivNpass App",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWFyanVuIiwiZGV2aWNlSWQiOiJkZXYtY2E2MWRkZDVmYWRhIiwidHlwZSI6InJlZnJlc2giLCJpYXQiOjE3OTc3NDU4OTgsImV4cCI6MTgwMDMzNzg5OH0.Xqz6rXasoEu6BnpIeVUCJaJAsgdkfaDaAW4Whbrm190",
+          "lastActiveAt": 1797745898273
+        },
+        {
+          "id": "dev-21b2e84514d9",
+          "name": "ANDROID GivNpass App",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWFyanVuIiwiZGV2aWNlSWQiOiJkZXYtMjFiMmU4NDUxNGQ5IiwidHlwZSI6InJlZnJlc2giLCJpYXQiOjE3OTc3NDY0MzMsImV4cCI6MTgwMDMzODQzM30._zlcEh6Tg4JWo9CyFq9bN468G3xgNq5J4F-4oDWBUGo",
+          "lastActiveAt": 1797746433199
+        },
+        {
+          "id": "dev-148f6739d7d4",
+          "name": "ANDROID GivNpass App",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWFyanVuIiwiZGV2aWNlSWQiOiJkZXYtMTQ4ZjY3MzlkN2Q0IiwidHlwZSI6InJlZnJlc2giLCJpYXQiOjE3OTc3NDcxNTEsImV4cCI6MTgwMDMzOTE1MX0._DcEO583tdnw-rdB1JbTdFxxaDMJQ9ZSpY6brj6KOfY",
+          "lastActiveAt": 1797747151494
+        },
+        {
+          "id": "dev-bb72c18875f2",
+          "name": "ANDROID GivNpass App",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LWFyanVuIiwiZGV2aWNlSWQiOiJkZXYtYmI3MmMxODg3NWYyIiwidHlwZSI6InJlZnJlc2giLCJpYXQiOjE3OTc4Njk2MjYsImV4cCI6MTgwMDQ2MTYyNn0.Ye1XJfdjjHNn2zwKNPYH06EOKkh7fbNLB9RSzMe0cTY",
+          "lastActiveAt": 1797869626369
+        }
+      ],
+      "status": "active",
+      "warnings": 0,
+      "createdAt": 1795507513107
+    },
+    {
+      "id": "u-divya",
+      "name": "Divya Kondapalli",
+      "username": "divya.runs",
+      "mobile": "9849011005",
+      "passwordHash": "c01d4ac12a48c10afd89d85fa502e77c:1d3bf37258ee55b773113fe27433ac03aa6a55c17e8e1f52429366dd295bfc35007fec04f9c99776fd6bcb634591aef94829a892560cee00116b8b3e2fd1d023",
+      "role": "trusted",
+      "zone": "Kondapur",
+      "areas": [
+        "Kondapur",
+        "Madhapur"
+      ],
+      "radiusKm": 3,
+      "interests": [
+        "Help",
+        "Events"
+      ],
+      "bio": "Botanical Garden 6 AM running club & Kondapur neighbor tool-share coordinator.",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=400&q=80",
+      "followers": [],
+      "following": [
+        "u-taraka"
+      ],
+      "blockedIds": [],
+      "mutedIds": [],
+      "privateAccount": false,
+      "presenceOptIn": false,
+      "online": false,
+      "lat": 17.4612,
+      "lng": 78.3661,
+      "walletCredits": 480,
+      "dailyPointsEarned": 0,
+      "dailyPointsDate": "2026-12-14",
+      "claimedPerks": [],
+      "walletActivity": [],
+      "notificationPrefs": {
+        "alerts": true,
+        "events": true,
+        "deals": true,
+        "messages": true,
+        "digest": false,
+        "quietHoursEnabled": false,
+        "quietStart": "23:00",
+        "quietEnd": "07:00"
+      },
+      "devices": [],
+      "status": "active",
+      "warnings": 0,
+      "createdAt": 1795939513107
+    },
+    {
+      "id": "u-rohit",
+      "name": "Rohit Gachibowli",
+      "username": "rohit.cycles",
+      "mobile": "9849011006",
+      "passwordHash": "c01d4ac12a48c10afd89d85fa502e77c:1d3bf37258ee55b773113fe27433ac03aa6a55c17e8e1f52429366dd295bfc35007fec04f9c99776fd6bcb634591aef94829a892560cee00116b8b3e2fd1d023",
+      "role": "user",
+      "zone": "Madhapur",
+      "areas": [
+        "Madhapur",
+        "Jubilee Hills"
+      ],
+      "radiusKm": 5,
+      "interests": [
+        "Deals",
+        "Events"
+      ],
+      "bio": "Mapping KBR Park outer loops and indie comedy/music nights around Madhapur.",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=400&q=80",
+      "followers": [
+        "u-pravallika"
+      ],
+      "following": [
+        "u-pravallika"
+      ],
+      "blockedIds": [],
+      "mutedIds": [],
+      "privateAccount": false,
+      "presenceOptIn": true,
+      "online": true,
+      "lat": 17.4498,
+      "lng": 78.3935,
+      "walletCredits": 390,
+      "dailyPointsEarned": 0,
+      "dailyPointsDate": "2026-12-14",
+      "claimedPerks": [],
+      "walletActivity": [],
+      "notificationPrefs": {
+        "alerts": true,
+        "events": true,
+        "deals": true,
+        "messages": true,
+        "digest": false,
+        "quietHoursEnabled": false,
+        "quietStart": "23:00",
+        "quietEnd": "07:00"
+      },
+      "devices": [],
+      "status": "active",
+      "warnings": 0,
+      "createdAt": 1796198713107
+    },
+    {
+      "id": "u-1797249211017",
+      "name": "Nagesh Y",
+      "username": "nagesh",
+      "mobile": "9988556644",
+      "passwordHash": "9b36b997181f80f767147fe2b7e331c1:d9cca6cd12c027554e30687969265ce08a22442a0f1950190cee80deba67085fc69479d4174cdf548cba201477358448425d38b90faac40fd357fdda43105d54",
+      "role": "user",
+      "zone": "Jubilee Hills",
+      "areas": [
+        "Jubilee Hills",
+        "Gachibowli",
+        "Hitech City"
+      ],
+      "radiusKm": 3,
+      "interests": [
+        "Food",
+        "Help",
+        "Events",
+        "Alerts"
+      ],
+      "bio": "Testing",
+      "avatar": "https://ui-avatars.com/api/?name=Nagesh%20Y&background=4F46E5&color=fff",
+      "followers": [],
+      "following": [
+        "u-pravallika",
+        "u-annabatula"
+      ],
+      "blockedIds": [],
+      "mutedIds": [],
+      "privateAccount": false,
+      "presenceOptIn": true,
+      "online": false,
+      "lat": 17.4325,
+      "lng": 78.407,
+      "walletCredits": 100,
+      "dailyPointsEarned": 0,
+      "dailyPointsDate": "2026-12-14",
+      "claimedPerks": [],
+      "walletActivity": [
+        {
+          "id": "wa-1797249211051",
+          "label": "Welcome Hyderabad Bonus",
+          "delta": 100,
+          "createdAt": 1797249211051
+        }
+      ],
+      "notificationPrefs": {
+        "alerts": true,
+        "events": true,
+        "deals": true,
+        "messages": true,
+        "digest": false,
+        "quietHoursEnabled": false,
+        "quietStart": "23:00",
+        "quietEnd": "07:00"
+      },
+      "devices": [
+        {
+          "id": "dev-be851f0a84ea",
+          "name": "ANDROID GivNpass App",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTE3OTcyNDkyMTEwMTciLCJkZXZpY2VJZCI6ImRldi1iZTg1MWYwYTg0ZWEiLCJ0eXBlIjoicmVmcmVzaCIsImlhdCI6MTc5NzI2NDExMywiZXhwIjoxNzk5ODU2MTEzfQ.2ef3_zmb1jvoYeOdO_1O4I4XWYxOTsx8NpslC5elyH4",
+          "lastActiveAt": 1797264113456
+        }
+      ],
+      "status": "active",
+      "warnings": 0,
+      "createdAt": 1797249211051
+    },
+    {
+      "id": "u-1797869735329",
+      "name": "Sneha",
+      "username": "jsjdkskd",
+      "mobile": "6363553109",
+      "passwordHash": "bfcf42a2b638dbf0dc16452d1b91f47a:be6b699a5b3cf80147447178185da017639065657a7928b11e9c917fbb6dfb030e37492769f8fcbbd62b490f5f280003aed9fad38adafc7cecce0d658ed97d59",
+      "role": "user",
+      "zone": "Banjara Hills",
+      "areas": [
+        "Banjara Hills"
+      ],
+      "radiusKm": 3,
+      "interests": [
+        "Transit",
+        "Events",
+        "Food",
+        "Help",
+        "Deals",
+        "Alerts"
+      ],
+      "bio": "",
+      "avatar": "https://ui-avatars.com/api/?name=Sneha&background=4F46E5&color=fff",
+      "followers": [
+        "u-arjun"
+      ],
+      "following": [
+        "u-pravallika",
+        "u-annabatula"
+      ],
+      "blockedIds": [],
+      "mutedIds": [],
+      "privateAccount": false,
+      "presenceOptIn": true,
+      "online": true,
+      "lat": 17.4156,
+      "lng": 78.4347,
+      "walletCredits": 125,
+      "dailyPointsEarned": 25,
+      "dailyPointsDate": "2026-12-21",
+      "claimedPerks": [],
+      "walletActivity": [
+        {
+          "id": "wa-1797869952626",
+          "label": "Signal in Jubilee Hills",
+          "delta": 25,
+          "createdAt": 1797869952626
+        },
+        {
+          "id": "wa-1797869735367",
+          "label": "Welcome Hyderabad Bonus",
+          "delta": 100,
+          "createdAt": 1797869735367
+        }
+      ],
+      "notificationPrefs": {
+        "alerts": true,
+        "events": true,
+        "deals": true,
+        "messages": true,
+        "digest": false,
+        "quietHoursEnabled": false,
+        "quietStart": "23:00",
+        "quietEnd": "07:00"
+      },
+      "devices": [
+        {
+          "id": "dev-f7bc5f0fca8a",
+          "name": "ANDROID GivNpass App",
+          "refreshToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1LTE3OTc4Njk3MzUzMjkiLCJkZXZpY2VJZCI6ImRldi1mN2JjNWYwZmNhOGEiLCJ0eXBlIjoicmVmcmVzaCIsImlhdCI6MTc5Nzg2OTczNSwiZXhwIjoxODAwNDYxNzM1fQ.EOJNeiL6h9694tYBtd7CyG8aER_Y0UtyBOCbbH4AyK0",
+          "lastActiveAt": 1797869735367
+        }
+      ],
+      "status": "active",
+      "warnings": 0,
+      "createdAt": 1797869735367
+    }
+  ],
+  "signals": [
+    {
+      "id": "sig-f3ab6051-1e2c-4e36-9cc3-4a039d44cf63",
+      "authorId": "u-1797869735329",
+      "zone": "Jubilee Hills",
+      "category": "Events",
+      "title": "Open Community Hangout & Demo Table in Jubilee Hills ✨",
+      "body": "Hosting an informal evening meetup in Jubilee Hills—bring your ideas, sketches, or laptop!",
+      "tags": [
+        "#Hyderabad",
+        "#Events",
+        "#JubileeHills"
+      ],
+      "mediaType": "image",
+      "mediaItems": [
+        {
+          "uri": "/media/uploads/d56deee3-a1b5-4d9a-ba65-7548d7983ddf.jpg",
+          "type": "image"
+        }
+      ],
+      "imageUrls": [
+        "/media/uploads/d56deee3-a1b5-4d9a-ba65-7548d7983ddf.jpg"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "1:1",
+      "lat": 17.43046742355309,
+      "lng": 78.4051650076229,
+      "expiresAt": 1797891552626,
+      "scheduledAt": null,
+      "createdAt": 1797869952626,
+      "likes": [],
+      "likeCount": 0,
+      "bookmarks": [],
+      "confirmations": [],
+      "ctaLabel": "Join event",
+      "poll": null,
+      "comments": [],
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sig-c94b71e0-509d-4340-8c01-44fafa5b883a",
+      "authorId": "u-arjun",
+      "zone": "Gachibowli",
+      "category": "Help",
+      "title": "Quick Neighbor Assistance Needed in Gachibowli 🤝",
+      "body": "Looking for a quick 5-minute hand near Gachibowli. Happy to treat filter coffee nearby!",
+      "tags": [
+        "#Hyderabad",
+        "#Food",
+        "#Gachibowli"
+      ],
+      "mediaType": "text",
+      "mediaItems": [],
+      "imageUrls": [],
+      "videoUrl": null,
+      "aspectRatio": "1:1",
+      "lat": 17.441145236732332,
+      "lng": 78.34995591092935,
+      "expiresAt": 1797891336397,
+      "scheduledAt": null,
+      "createdAt": 1797869736397,
+      "likes": [],
+      "likeCount": 0,
+      "bookmarks": [],
+      "confirmations": [],
+      "ctaLabel": "Offer help",
+      "poll": null,
+      "comments": [],
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sig-fcf76ba7-3645-4a32-b5c8-962f7f4b1675",
+      "authorId": "u-arjun",
+      "zone": "Gachibowli",
+      "category": "Help",
+      "title": "Quick Neighbor Assistance Needed in Gachibowli 🤝",
+      "body": "Looking for a quick 5-minute hand near Gachibowli. Happy to treat filter coffee nearby!",
+      "tags": [
+        "#Hyderabad",
+        "#Food",
+        "#Gachibowli"
+      ],
+      "mediaType": "image",
+      "mediaItems": [
+        {
+          "uri": "/media/uploads/7a328d4e-8224-458e-beed-771404145d33.jpg",
+          "type": "image"
+        }
+      ],
+      "imageUrls": [
+        "/media/uploads/7a328d4e-8224-458e-beed-771404145d33.jpg"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "1:1",
+      "lat": 17.4413734212168,
+      "lng": 78.34763791160552,
+      "expiresAt": 1797769340127,
+      "scheduledAt": null,
+      "createdAt": 1797747740127,
+      "likes": [],
+      "likeCount": 0,
+      "bookmarks": [],
+      "confirmations": [
+        "u-arjun"
+      ],
+      "ctaLabel": "Offer help",
+      "poll": null,
+      "comments": [],
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sig-5cd2cfb5-ff1c-475b-9c9b-cdd059935025",
+      "authorId": "u-arjun",
+      "zone": "Gachibowli",
+      "category": "Events",
+      "title": "Open Community Hangout & Demo Table in Gachibowli ✨",
+      "body": "Hosting an informal evening meetup in Gachibowli—bring your ideas, sketches, or laptop!",
+      "tags": [
+        "#Hyderabad",
+        "#Events",
+        "#Gachibowli"
+      ],
+      "mediaType": "video",
+      "mediaItems": [
+        {
+          "uri": "/media/uploads/16558363-9675-4315-9773-2aac5fa9ca64.mp4",
+          "type": "video"
+        }
+      ],
+      "imageUrls": [],
+      "videoUrl": "/media/uploads/16558363-9675-4315-9773-2aac5fa9ca64.mp4",
+      "aspectRatio": "1:1",
+      "lat": 17.437964598171742,
+      "lng": 78.34862102738947,
+      "expiresAt": 1797768788094,
+      "scheduledAt": null,
+      "createdAt": 1797747188094,
+      "likes": [],
+      "likeCount": 0,
+      "bookmarks": [],
+      "confirmations": [],
+      "ctaLabel": "Join event",
+      "poll": null,
+      "comments": [],
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sample-pravallika",
+      "authorId": "u-pravallika",
+      "zone": "Jubilee Hills",
+      "category": "Events",
+      "title": "A tiny visitor on my morning walk",
+      "body": "Spent ten minutes trying to get this close-up without shaking my phone. Anyone else into macro videos?",
+      "ctaLabel": "Join the walk",
+      "tags": [
+        "#Hyderabad",
+        "#Events",
+        "#JubileeHills"
+      ],
+      "mediaType": "video",
+      "imageUrls": [],
+      "videoUrl": "/media/samples/garden.mp4",
+      "aspectRatio": "4:3",
+      "lat": 17.4339,
+      "lng": 78.4092,
+      "createdAt": 1797744670909,
+      "expiresAt": 1798349650909,
+      "likes": [],
+      "likeCount": 0,
+      "comments": [],
+      "bookmarks": [],
+      "confirmations": [],
+      "poll": null,
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sample-taraka",
+      "authorId": "u-taraka",
+      "zone": "Banjara Hills",
+      "category": "Food",
+      "title": "Two good reasons to get up early ☕",
+      "body": "Coffee first, then a warm croissant. Swipe for the pastry! Where do you go for breakfast in Banjara Hills?",
+      "ctaLabel": "Share a spot",
+      "tags": [
+        "#Hyderabad",
+        "#Food",
+        "#BanjaraHills"
+      ],
+      "mediaType": "carousel",
+      "imageUrls": [
+        "/media/samples/coffee.jpg",
+        "/media/samples/bakery.jpg"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "4:3",
+      "lat": 17.4171,
+      "lng": 78.4319,
+      "createdAt": 1797743950909,
+      "expiresAt": 1798349650909,
+      "likes": [],
+      "likeCount": 0,
+      "comments": [],
+      "bookmarks": [],
+      "confirmations": [],
+      "poll": null,
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sample-arjun",
+      "authorId": "u-arjun",
+      "zone": "Gachibowli",
+      "category": "Help",
+      "title": "Any other early morning dog walkers?",
+      "body": "These two have decided 6:30 is the perfect time to run. Looking for a quiet route away from the main road.",
+      "ctaLabel": "Suggest a route",
+      "tags": [
+        "#Hyderabad",
+        "#Help",
+        "#Gachibowli"
+      ],
+      "mediaType": "image",
+      "imageUrls": [
+        "/media/samples/dogs.jpg"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "4:3",
+      "lat": 17.4418,
+      "lng": 78.3511,
+      "createdAt": 1797743230909,
+      "expiresAt": 1798349650909,
+      "likes": [],
+      "likeCount": 0,
+      "comments": [],
+      "bookmarks": [],
+      "confirmations": [],
+      "poll": null,
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sample-divya",
+      "authorId": "u-divya",
+      "zone": "Kondapur",
+      "category": "Events",
+      "title": "Acoustic night, no backing tracks",
+      "body": "My favorite part was when the room sang the last chorus together. Who should we invite to the next open mic?",
+      "ctaLabel": "Suggest an artist",
+      "tags": [
+        "#Hyderabad",
+        "#Events",
+        "#Kondapur"
+      ],
+      "mediaType": "image",
+      "imageUrls": [
+        "/media/samples/music.jpg"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "4:3",
+      "lat": 17.4612,
+      "lng": 78.3661,
+      "createdAt": 1797742510909,
+      "expiresAt": 1798349650909,
+      "likes": [],
+      "likeCount": 0,
+      "comments": [],
+      "bookmarks": [],
+      "confirmations": [
+        "u-arjun"
+      ],
+      "poll": null,
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sample-rohit",
+      "authorId": "u-rohit",
+      "zone": "Madhapur",
+      "category": "Food",
+      "title": "Friday pizza experiment 🍕",
+      "body": "Left the dough in the fridge overnight this time. Finally got those bubbles at the edges! Happy to share the recipe.",
+      "ctaLabel": "Ask for recipe",
+      "tags": [
+        "#Hyderabad",
+        "#Food",
+        "#Madhapur"
+      ],
+      "mediaType": "image",
+      "imageUrls": [
+        "/media/samples/pizza.jpg"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "4:3",
+      "lat": 17.4498,
+      "lng": 78.3935,
+      "createdAt": 1797741790909,
+      "expiresAt": 1798349650909,
+      "likes": [],
+      "likeCount": 0,
+      "comments": [],
+      "bookmarks": [],
+      "confirmations": [],
+      "poll": null,
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sample-annabatula",
+      "authorId": "u-annabatula",
+      "zone": "Hitech City",
+      "category": "Events",
+      "title": "From my last trip out of the city",
+      "body": "Trying to get a few people together in Hitech City to compare night photography settings. Bring a favorite shot, even if it’s from your phone.",
+      "ctaLabel": "Join the group",
+      "tags": [
+        "#Hyderabad",
+        "#Events",
+        "#HitechCity"
+      ],
+      "mediaType": "image",
+      "imageUrls": [
+        "/media/samples/stars.jpg"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "4:3",
+      "lat": 17.4448,
+      "lng": 78.3789,
+      "createdAt": 1797741070909,
+      "expiresAt": 1798349650909,
+      "likes": [],
+      "likeCount": 0,
+      "comments": [],
+      "bookmarks": [],
+      "confirmations": [
+        "u-arjun"
+      ],
+      "poll": null,
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sig-1",
+      "authorId": "u-taraka",
+      "zone": "Jubilee Hills",
+      "category": "Food",
+      "title": "Fresh Irani Chai & Osmania Biscuits on Road No. 36",
+      "body": "Steaming kettle just poured a fresh batch. Grabbing two extra cups before our late-night Jubilee Hills cruise wraps up.",
+      "tags": [
+        "#Hyderabad",
+        "#JubileeHills",
+        "#IraniChai"
+      ],
+      "mediaType": "video",
+      "videoUrl": "https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "aspectRatio": "1:1",
+      "lat": 17.4329,
+      "lng": 78.4084,
+      "expiresAt": 1797257113107,
+      "createdAt": 1797233713107,
+      "likes": [
+        "u-pravallika",
+        "u-arjun"
+      ],
+      "likeCount": 142,
+      "bookmarks": [],
+      "confirmations": [
+        "u-pravallika"
+      ],
+      "ctaLabel": "Join Chai Run",
+      "poll": null,
+      "comments": [
+        {
+          "id": "c-1",
+          "authorId": "u-pravallika",
+          "text": "Save me two biscuits! Crossing Road No. 36 now.",
+          "parentId": null,
+          "createdAt": 1797234433107
+        },
+        {
+          "id": "c-2",
+          "authorId": "u-taraka",
+          "text": "Done! Kept a fresh plate aside for you.",
+          "parentId": "c-1",
+          "createdAt": 1797234793107
+        }
+      ],
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sig-2",
+      "authorId": "u-annabatula",
+      "zone": "Hitech City",
+      "category": "Transit",
+      "title": "Hitech City to Raidurg Metro & Feeder Shuttle Queue Update",
+      "body": "Blue Line trains arriving every 4 minutes. Electric feeder autos at Gate A have zero wait right now.",
+      "tags": [
+        "#HYDMetro",
+        "#HitechCity",
+        "#Commute"
+      ],
+      "mediaType": "carousel",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "4:3",
+      "lat": 17.4442,
+      "lng": 78.3779,
+      "expiresAt": 1797248113107,
+      "createdAt": 1797231913107,
+      "likes": [
+        "u-arjun"
+      ],
+      "likeCount": 96,
+      "bookmarks": [
+        "u-arjun"
+      ],
+      "confirmations": [
+        "u-arjun"
+      ],
+      "ctaLabel": "Confirm Route",
+      "poll": {
+        "question": "How is Gate A shuttle wait right now?",
+        "options": [
+          {
+            "id": "po-1",
+            "label": "Under 3 mins",
+            "votes": [
+              "u-annabatula",
+              "u-arjun"
+            ]
+          },
+          {
+            "id": "po-2",
+            "label": "5–10 mins",
+            "votes": [
+              "u-rohit"
+            ]
+          },
+          {
+            "id": "po-3",
+            "label": "Crowded (10m+)",
+            "votes": []
+          }
+        ]
+      },
+      "comments": [
+        {
+          "id": "c-3",
+          "authorId": "u-arjun",
+          "text": "Super helpful—just boarded the Raidurg train!",
+          "parentId": null,
+          "createdAt": 1797232633107
+        }
+      ],
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sig-3",
+      "authorId": "u-arjun",
+      "zone": "Gachibowli",
+      "category": "Events",
+      "title": "Gachibowli Late-Night Builder Sprint & Demo Table",
+      "body": "Three open seats at our Financial District table tonight—shipping interactive prototypes, local AI tools, and pitch feedback.",
+      "tags": [
+        "#Gachibowli",
+        "#BuildersHYD",
+        "#NightSprint"
+      ],
+      "mediaType": "carousel",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "1:1",
+      "lat": 17.4408,
+      "lng": 78.3498,
+      "expiresAt": 1797260713107,
+      "createdAt": 1797230113107,
+      "likes": [
+        "u-pravallika",
+        "u-rohit"
+      ],
+      "likeCount": 208,
+      "bookmarks": [],
+      "confirmations": [],
+      "ctaLabel": "Claim Seat",
+      "poll": null,
+      "comments": [],
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sig-4",
+      "authorId": "u-divya",
+      "zone": "Kondapur",
+      "category": "Help",
+      "title": "Borrow Floor Bike Pump / Allen Key Near Kondapur Botanical Rd?",
+      "body": "Front tire pressure dropped before our morning loop. Happy to treat filter coffee nearby for a quick 5-minute top-up!",
+      "tags": [
+        "#Kondapur",
+        "#NeighborHelp",
+        "#CyclingHYD"
+      ],
+      "mediaType": "image",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "4:3",
+      "lat": 17.4606,
+      "lng": 78.3652,
+      "expiresAt": 1797253513107,
+      "createdAt": 1797228313107,
+      "likes": [
+        "u-rohit"
+      ],
+      "likeCount": 74,
+      "bookmarks": [],
+      "confirmations": [
+        "u-rohit"
+      ],
+      "ctaLabel": "Offer Help",
+      "poll": null,
+      "comments": [
+        {
+          "id": "c-4",
+          "authorId": "u-rohit",
+          "text": "I have a portable pump 5 mins away—messaging you!",
+          "parentId": null,
+          "createdAt": 1797229393107
+        }
+      ],
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sig-5",
+      "authorId": "u-rohit",
+      "zone": "Madhapur",
+      "category": "Deals",
+      "title": "2 Extra Passes for Acoustic & Comedy Night Near Durgam Cheruvu",
+      "body": "Two friends could not make tonight’s 9:30 PM show in Madhapur. Happy to pass them along at face value.",
+      "tags": [
+        "#Madhapur",
+        "#HyderabadGigs",
+        "#FlashPass"
+      ],
+      "mediaType": "carousel",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "1:1",
+      "lat": 17.4489,
+      "lng": 78.3924,
+      "expiresAt": 1797249913107,
+      "createdAt": 1797226513107,
+      "likes": [],
+      "likeCount": 119,
+      "bookmarks": [],
+      "confirmations": [],
+      "ctaLabel": "Claim Pass",
+      "poll": null,
+      "comments": [],
+      "moderationStatus": "approved"
+    },
+    {
+      "id": "sig-6",
+      "authorId": "u-pravallika",
+      "zone": "Banjara Hills",
+      "category": "Alerts",
+      "title": "Scheduled Water Line Maintenance — Banjara Hills Road No. 12",
+      "body": "Low pressure advisory between 6:00 AM and 9:30 AM tomorrow morning. Store utility water tonight.",
+      "tags": [
+        "#BanjaraHills",
+        "#CivicAlert",
+        "#Hyderabad"
+      ],
+      "mediaType": "image",
+      "imageUrls": [
+        "https://images.unsplash.com/photo-1541919329513-35f7af297129?auto=format&fit=crop&w=1000&q=80"
+      ],
+      "videoUrl": null,
+      "aspectRatio": "4:3",
+      "lat": 17.4165,
+      "lng": 78.4331,
+      "expiresAt": 1797278713107,
+      "createdAt": 1797224713107,
+      "likes": [
+        "u-annabatula",
+        "u-taraka"
+      ],
+      "likeCount": 164,
+      "bookmarks": [],
+      "confirmations": [
+        "u-taraka",
+        "u-arjun"
+      ],
+      "ctaLabel": "Acknowledge",
+      "poll": null,
+      "comments": [],
+      "moderationStatus": "approved"
+    }
+  ],
+  "stories": [
+    {
+      "id": "st-1797869952626",
+      "authorId": "u-1797869735329",
+      "zone": "Jubilee Hills",
+      "signalId": "sig-f3ab6051-1e2c-4e36-9cc3-4a039d44cf63",
+      "scheduledAt": null,
+      "expiresAt": 1797956352626,
+      "seenBy": [
+        "u-arjun"
+      ],
+      "reactions": [],
+      "slides": [
+        {
+          "id": "sl-1797869952626-0",
+          "tag": "⚡ JUBILEE HILLS LIVE",
+          "timeLabel": "Just now",
+          "palette": [
+            "#4F46E5",
+            "#7C3AED",
+            "#06B6D4"
+          ],
+          "caption": "Open Community Hangout & Demo Table in Jubilee Hills ✨",
+          "imageUrl": "/media/uploads/d56deee3-a1b5-4d9a-ba65-7548d7983ddf.jpg"
+        }
+      ]
+    },
+    {
+      "id": "st-1797869736397",
+      "authorId": "u-arjun",
+      "zone": "Gachibowli",
+      "signalId": "sig-c94b71e0-509d-4340-8c01-44fafa5b883a",
+      "scheduledAt": null,
+      "expiresAt": 1797956136397,
+      "seenBy": [
+        "u-1797869735329",
+        "u-arjun"
+      ],
+      "reactions": [],
+      "slides": [
+        {
+          "id": "sl-1797869736397-0",
+          "tag": "⚡ GACHIBOWLI LIVE",
+          "timeLabel": "Just now",
+          "palette": [
+            "#4F46E5",
+            "#7C3AED",
+            "#06B6D4"
+          ],
+          "caption": "Quick Neighbor Assistance Needed in Gachibowli 🤝"
+        }
+      ]
+    },
+    {
+      "id": "st-1797747188094",
+      "authorId": "u-arjun",
+      "zone": "Gachibowli",
+      "signalId": "sig-5cd2cfb5-ff1c-475b-9c9b-cdd059935025",
+      "scheduledAt": null,
+      "expiresAt": 1797833588094,
+      "seenBy": [],
+      "reactions": [],
+      "slides": [
+        {
+          "id": "sl-1797747188094-0",
+          "tag": "⚡ GACHIBOWLI LIVE",
+          "timeLabel": "Just now",
+          "palette": [
+            "#4F46E5",
+            "#7C3AED",
+            "#06B6D4"
+          ],
+          "caption": "Open Community Hangout & Demo Table in Gachibowli ✨",
+          "videoUrl": "/media/uploads/16558363-9675-4315-9773-2aac5fa9ca64.mp4"
+        }
+      ]
+    },
+    {
+      "id": "st-pravallika",
+      "authorId": "u-pravallika",
+      "zone": "Jubilee Hills",
+      "expiresAt": 1797314713107,
+      "seenBy": [
+        "u-1797249211017"
+      ],
+      "reactions": [
+        {
+          "userId": "u-1797249211017",
+          "emoji": "💬",
+          "createdAt": 1797264119140
+        }
+      ],
+      "slides": [
+        {
+          "id": "sl-1",
+          "tag": "☕ JUBILEE HILLS LIVE",
+          "timeLabel": "12m ago",
+          "palette": [
+            "#4C1D95",
+            "#DB2777",
+            "#F59E0B"
+          ],
+          "caption": "Golden hour filter coffee & acoustic jam starting near Road No. 36!"
+        },
+        {
+          "id": "sl-2",
+          "tag": "🎨 SKETCH WALK",
+          "timeLabel": "8m ago",
+          "palette": [
+            "#1E3A8A",
+            "#0891B2",
+            "#10B981"
+          ],
+          "caption": "Bringing extra sketchbooks for the Durgam Cheruvu sunset walk."
+        }
+      ]
+    },
+    {
+      "id": "st-annabatula",
+      "authorId": "u-annabatula",
+      "zone": "Hitech City",
+      "expiresAt": 1797307513107,
+      "seenBy": [],
+      "reactions": [],
+      "slides": [
+        {
+          "id": "sl-3",
+          "tag": "🚇 METRO CORRIDOR",
+          "timeLabel": "22m ago",
+          "palette": [
+            "#0F172A",
+            "#2563EB",
+            "#06B6D4"
+          ],
+          "caption": "Raidurg to Ameerpet Blue Line moving smoothly—zero station queue tonight."
+        }
+      ]
+    },
+    {
+      "id": "st-taraka",
+      "authorId": "u-taraka",
+      "zone": "Banjara Hills",
+      "expiresAt": 1797303913107,
+      "seenBy": [],
+      "reactions": [],
+      "slides": [
+        {
+          "id": "sl-4",
+          "tag": "🫖 IRANI CHAI REEL",
+          "timeLabel": "35m ago",
+          "palette": [
+            "#451A03",
+            "#B45309",
+            "#E11D48"
+          ],
+          "caption": "Fresh Osmania biscuits straight out of the oven in Banjara Hills."
+        }
+      ]
+    },
+    {
+      "id": "st-divya",
+      "authorId": "u-divya",
+      "zone": "Kondapur",
+      "expiresAt": 1797300313107,
+      "seenBy": [],
+      "reactions": [],
+      "slides": [
+        {
+          "id": "sl-5",
+          "tag": "🌿 KONDAPUR RUN",
+          "timeLabel": "1h ago",
+          "palette": [
+            "#064E3B",
+            "#059669",
+            "#0284C7"
+          ],
+          "caption": "Botanical Garden 6:15 AM morning run group meeting at Gate 1."
+        }
+      ]
+    }
+  ],
+  "threads": [
+    {
+      "id": "th-1797870105846",
+      "type": "direct",
+      "title": null,
+      "participantIds": [
+        "u-arjun",
+        "u-1797869735329"
+      ],
+      "isRequest": false,
+      "unreadBy": {
+        "u-arjun": 0,
+        "u-1797869735329": 0
+      },
+      "messages": [
+        {
+          "id": "m-1797870118561",
+          "senderId": "u-arjun",
+          "text": "Hi",
+          "mediaUrl": null,
+          "readBy": [
+            "u-arjun",
+            "u-1797869735329"
+          ],
+          "createdAt": 1797870118561
+        },
+        {
+          "id": "m-1797870151917",
+          "senderId": "u-1797869735329",
+          "text": "Hello",
+          "mediaUrl": null,
+          "readBy": [
+            "u-1797869735329",
+            "u-arjun"
+          ],
+          "createdAt": 1797870151917
+        },
+        {
+          "id": "m-1797870167138",
+          "senderId": "u-1797869735329",
+          "text": "Hello",
+          "mediaUrl": null,
+          "readBy": [
+            "u-1797869735329",
+            "u-arjun"
+          ],
+          "createdAt": 1797870167138
+        },
+        {
+          "id": "m-1797870173635",
+          "senderId": "u-arjun",
+          "text": "Thinnava junnu",
+          "mediaUrl": null,
+          "readBy": [
+            "u-arjun",
+            "u-1797869735329"
+          ],
+          "createdAt": 1797870173635
+        },
+        {
+          "id": "m-1797870181633",
+          "senderId": "u-1797869735329",
+          "text": "Tinaledu",
+          "mediaUrl": null,
+          "readBy": [
+            "u-1797869735329",
+            "u-arjun"
+          ],
+          "createdAt": 1797870181633
+        },
+        {
+          "id": "m-1797870202325",
+          "senderId": "u-arjun",
+          "text": "🥰",
+          "mediaUrl": null,
+          "readBy": [
+            "u-arjun",
+            "u-1797869735329"
+          ],
+          "createdAt": 1797870202325
+        },
+        {
+          "id": "m-1797870351746",
+          "senderId": "u-arjun",
+          "text": "Buvva thinu junnu bubulu",
+          "mediaUrl": null,
+          "readBy": [
+            "u-arjun",
+            "u-1797869735329"
+          ],
+          "createdAt": 1797870351746
+        }
+      ]
+    },
+    {
+      "id": "th-1797264119140",
+      "type": "direct",
+      "title": null,
+      "participantIds": [
+        "u-1797249211017",
+        "u-pravallika"
+      ],
+      "isRequest": false,
+      "unreadBy": {
+        "u-pravallika": 3,
+        "u-1797249211017": 0
+      },
+      "messages": [
+        {
+          "id": "m-1797264119140",
+          "senderId": "u-1797249211017",
+          "text": "Replied to your story: Hello",
+          "mediaUrl": null,
+          "readBy": [
+            "u-1797249211017"
+          ],
+          "createdAt": 1797264119140
+        },
+        {
+          "id": "m-1797264136899",
+          "senderId": "u-1797249211017",
+          "text": "Meet at Road No. 36 ☕",
+          "mediaUrl": null,
+          "readBy": [
+            "u-1797249211017"
+          ],
+          "createdAt": 1797264136899
+        },
+        {
+          "id": "m-1797264137830",
+          "senderId": "u-1797249211017",
+          "text": "Meet at Road No. 36 ☕",
+          "mediaUrl": null,
+          "readBy": [
+            "u-1797249211017"
+          ],
+          "createdAt": 1797264137830
+        }
+      ]
+    },
+    {
+      "id": "th-1",
+      "type": "direct",
+      "title": null,
+      "participantIds": [
+        "u-arjun",
+        "u-pravallika"
+      ],
+      "isRequest": false,
+      "unreadBy": {
+        "u-arjun": 0,
+        "u-pravallika": 3
+      },
+      "messages": [
+        {
+          "id": "m-1",
+          "senderId": "u-pravallika",
+          "text": "Hey Arjun! Are you joining the Road No. 36 chai & sketch meetup?",
+          "mediaUrl": null,
+          "readBy": [
+            "u-pravallika",
+            "u-arjun"
+          ],
+          "createdAt": 1797232813107
+        },
+        {
+          "id": "m-2",
+          "senderId": "u-arjun",
+          "text": "Yes! Reaching Jubilee Hills in 10 minutes.",
+          "mediaUrl": null,
+          "readBy": [
+            "u-arjun",
+            "u-pravallika"
+          ],
+          "createdAt": 1797233113107
+        },
+        {
+          "id": "m-3",
+          "senderId": "u-pravallika",
+          "text": "Awesome, saved you a window seat by the cafe!",
+          "mediaUrl": null,
+          "readBy": [
+            "u-pravallika",
+            "u-arjun"
+          ],
+          "createdAt": 1797233593107
+        },
+        {
+          "id": "m-1797743786771",
+          "senderId": "u-arjun",
+          "text": "On my way! 🛵",
+          "mediaUrl": null,
+          "readBy": [
+            "u-arjun"
+          ],
+          "createdAt": 1797743786771
+        },
+        {
+          "id": "m-1797743791782",
+          "senderId": "u-arjun",
+          "text": "sss",
+          "mediaUrl": null,
+          "readBy": [
+            "u-arjun"
+          ],
+          "createdAt": 1797743791782
+        },
+        {
+          "id": "m-1797744643662",
+          "senderId": "u-arjun",
+          "text": "Meet at Road No. 36 ☕",
+          "mediaUrl": null,
+          "readBy": [
+            "u-arjun"
+          ],
+          "createdAt": 1797744643662
+        }
+      ]
+    },
+    {
+      "id": "th-2",
+      "type": "direct",
+      "title": null,
+      "participantIds": [
+        "u-arjun",
+        "u-annabatula"
+      ],
+      "isRequest": false,
+      "unreadBy": {
+        "u-arjun": 0
+      },
+      "messages": [
+        {
+          "id": "m-4",
+          "senderId": "u-annabatula",
+          "text": "Hitech City Metro Gate A feeder shuttles are clear right now.",
+          "mediaUrl": null,
+          "readBy": [
+            "u-annabatula",
+            "u-arjun"
+          ],
+          "createdAt": 1797231313107
+        }
+      ]
+    },
+    {
+      "id": "th-group-1",
+      "type": "group",
+      "title": "Hyderabad Weekend Cyclists & Chai",
+      "participantIds": [
+        "u-arjun",
+        "u-pravallika",
+        "u-rohit",
+        "u-divya"
+      ],
+      "isRequest": false,
+      "unreadBy": {},
+      "messages": [
+        {
+          "id": "m-5",
+          "senderId": "u-rohit",
+          "text": "KBR outer loop starts 6:00 AM sharp this Saturday!",
+          "mediaUrl": null,
+          "readBy": [
+            "u-rohit",
+            "u-arjun"
+          ],
+          "createdAt": 1797228313107
+        }
+      ]
+    }
+  ],
+  "perks": [
+    {
+      "id": "perk-chai",
+      "partner": "Niloufer Heritage Brew",
+      "title": "Free Irani Chai & Osmania Combo",
+      "zone": "Jubilee Hills · Road No. 36",
+      "cost": 150,
+      "codePrefix": "GNP-CHAI"
+    },
+    {
+      "id": "perk-metro",
+      "partner": "HYD Metro Feeder",
+      "title": "₹50 Electric Shuttle Pass",
+      "zone": "Raidurg · Hitech City",
+      "cost": 200,
+      "codePrefix": "GNP-METRO"
+    },
+    {
+      "id": "perk-acoustic",
+      "partner": "Durgam Cheruvu Stage",
+      "title": "Priority Entry · Acoustic Evening",
+      "zone": "Madhapur Amphitheatre",
+      "cost": 300,
+      "codePrefix": "GNP-STAGE"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n-1",
+      "userId": "u-arjun",
+      "type": "alert",
+      "title": "Water Maintenance Advisory · Banjara Hills",
+      "body": "Scheduled maintenance on Road No. 12 tomorrow 6:00 AM–9:30 AM.",
+      "targetSignalId": "sig-6",
+      "read": false,
+      "createdAt": 1797234013107
+    },
+    {
+      "id": "n-2",
+      "userId": "u-arjun",
+      "type": "reply",
+      "title": "Pravallika commented on Chai Run",
+      "body": "\"Save me two biscuits! Crossing Road No. 36 now.\"",
+      "targetSignalId": "sig-1",
+      "read": false,
+      "createdAt": 1797232213107
+    },
+    {
+      "id": "n-3",
+      "userId": "u-arjun",
+      "type": "deal",
+      "title": "Flash Pass in Madhapur",
+      "body": "2 extra acoustic & comedy passes posted 2.3 km away.",
+      "targetSignalId": "sig-5",
+      "read": true,
+      "createdAt": 1797224713107
+    }
+  ],
+  "reports": [],
+  "grievances": [],
+  "otps": {
+    "9163635531": {
+      "code": "123456",
+      "purpose": "register",
+      "name": "Sneha",
+      "username": "jsjdkskd",
+      "attempts": 0,
+      "sentAt": 1797869516598,
+      "expiresAt": 1797869816598
+    }
+  },
+  "loginFailures": {},
+  "consentLogs": [
+    {
+      "id": "con-1797249186573",
+      "mobile": "9988556644",
+      "purpose": "account_terms_privacy",
+      "grantedAt": "2026-12-14T11:53:06.573Z"
+    },
+    {
+      "id": "con-1797869516598",
+      "mobile": "9163635531",
+      "purpose": "account_terms_privacy",
+      "grantedAt": "2026-12-21T16:11:56.598Z"
+    },
+    {
+      "id": "con-1797869616269",
+      "mobile": "6363553109",
+      "purpose": "account_terms_privacy",
+      "grantedAt": "2026-12-21T16:13:36.269Z"
+    }
+  ],
+  "localities": [
+    {
+      "id": "jubilee-hills",
+      "name": "Jubilee Hills",
+      "lat": 17.4325,
+      "lng": 78.407,
+      "active": true
+    },
+    {
+      "id": "banjara-hills",
+      "name": "Banjara Hills",
+      "lat": 17.4156,
+      "lng": 78.4347,
+      "active": true
+    },
+    {
+      "id": "gachibowli",
+      "name": "Gachibowli",
+      "lat": 17.4401,
+      "lng": 78.3489,
+      "active": true
+    },
+    {
+      "id": "madhapur",
+      "name": "Madhapur",
+      "lat": 17.4483,
+      "lng": 78.3915,
+      "active": true
+    },
+    {
+      "id": "kondapur",
+      "name": "Kondapur",
+      "lat": 17.46,
+      "lng": 78.364,
+      "active": true
+    },
+    {
+      "id": "hitech-city",
+      "name": "Hitech City",
+      "lat": 17.4435,
+      "lng": 78.3772,
+      "active": true
+    }
+  ]
+}

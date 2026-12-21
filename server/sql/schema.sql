@@ -1,0 +1,42 @@
+-- GivNpass PostgreSQL Schema (for pgAdmin 4)
+CREATE TABLE IF NOT EXISTS users (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  username TEXT UNIQUE NOT NULL,
+  mobile TEXT UNIQUE NOT NULL,
+  role TEXT NOT NULL DEFAULT 'user',
+  zone TEXT NOT NULL,
+  areas JSONB NOT NULL DEFAULT '[]',
+  radius_km INTEGER NOT NULL DEFAULT 3,
+  interests JSONB NOT NULL DEFAULT '[]',
+  bio TEXT DEFAULT '',
+  wallet_credits INTEGER NOT NULL DEFAULT 100,
+  private_account BOOLEAN NOT NULL DEFAULT FALSE,
+  status TEXT NOT NULL DEFAULT 'active',
+  created_at BIGINT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS signals (
+  id TEXT PRIMARY KEY,
+  author_id TEXT NOT NULL,
+  zone TEXT NOT NULL,
+  category TEXT NOT NULL,
+  title TEXT NOT NULL,
+  body TEXT NOT NULL,
+  like_count INTEGER NOT NULL DEFAULT 0,
+  moderation_status TEXT NOT NULL DEFAULT 'approved',
+  expires_at BIGINT NOT NULL,
+  created_at BIGINT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS consent_logs (
+  id TEXT PRIMARY KEY,
+  mobile TEXT NOT NULL,
+  purpose TEXT NOT NULL,
+  granted_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+ALTER TABLE signals ADD COLUMN IF NOT EXISTS image_urls JSONB NOT NULL DEFAULT '[]';
+ALTER TABLE signals ADD COLUMN IF NOT EXISTS video_url TEXT;
+ALTER TABLE signals ADD COLUMN IF NOT EXISTS media_type TEXT NOT NULL DEFAULT 'text';
+ALTER TABLE signals ADD COLUMN IF NOT EXISTS media_items JSONB NOT NULL DEFAULT '[]';
