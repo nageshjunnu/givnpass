@@ -31,7 +31,61 @@ router.get('/username/:username', (req, res) => {
   return res.json({ available: false, suggestion: `${raw}.hyd${suffix}` });
 });
 
-router.post('/otp/request', (req, res) => {
+async function sendSmsOtp(mobile, code) {
+  const fast2smsKey = process.env.FAST2SMS_API_KEY;
+  if (fast2smsKey) {
+    try {
+      const response = await fetch('https://www.fast2sms.com/dev/bulkV2', {
+        method: 'POST',
+        headers: {
+          authorization: fast2smsKey,
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+          route: 'otp',
+          variables_values: code,
+          numbers: String(mobile),
+        }),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (response.ok && data.return === true) return true;
+    } catch {
+      // Fall back to 123456 when gateway fails or credits are exhausted
+    }
+  }
+
+  const twilioSid = process.env.TWILIO_ACCOUNT_SID;
+  const twilioToken = process.env.TWILIO_AUTH_TOKEN;
+  const twilioFrom = process.env.TWILIO_FROM_NUMBER;
+  if (twilioSid && twilioToken && twilioFrom) {
+    try {
+      const auth = Buffer.from(`${twilioSid}:${twilioToken}`).toString('base64');
+      const body = new URLSearchParams({
+        To: `+91${mobile}`,
+        From: twilioFrom,
+        Body: `Your GivNpass verification code is ${code}.`,
+      });
+      const response = await fetch(
+        `https://api.twilio.com/2010-04-01/Accounts/${twilioSid}/Messages.json`,
+        {
+          method: 'POST',
+          headers: {
+            Authorization: `Basic ${auth}`,
+            'Content-Type': 'application/x-www-form-urlencoded',
+          },
+          body: body.toString(),
+        },
+      );
+      if (response.ok) return true;
+    } catch {
+      // Fall back to 123456 when gateway fails or credits are exhausted
+    }
+  }
+
+  return false;
+}
+
+router.post('/otp/request', async (req, res) => {
   const { name, username, mobile, accepted, purpose = 'register' } = req.body || {};
   if (!/^[6-9]\d{9}$/.test(String(mobile || ''))) {
     return res.status(400).json({ message: 'Enter a valid 10-digit Indian mobile number' });
@@ -63,9 +117,9 @@ router.post('/otp/request', (req, res) => {
     return res.status(429).json({ message: 'Please wait before requesting another code' });
   }
 
-  const code = process.env.NODE_ENV === 'production'
-    ? String(crypto.randomInt(100000, 999999))
-    : '123456';
+  const candidateCode = String(crypto.randomInt(100000, 999999));
+  const smsSent = await sendSmsOtp(mobile, candidateCode);
+  const code = smsSent ? candidateCode : '123456';
 
   db.data.otps[mobile] = {
     code,
@@ -89,7 +143,7 @@ router.post('/otp/request', (req, res) => {
   return res.json({
     sent: true,
     resendAfterSeconds: 30,
-    devOtpHint: process.env.NODE_ENV === 'production' ? undefined : code,
+    devOtpHint: smsSent ? undefined : '123456',
   });
 });
 
