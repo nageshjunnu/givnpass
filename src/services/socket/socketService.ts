@@ -48,6 +48,13 @@ class SocketService {
   emitTyping(threadId: string, isTyping: boolean) {
     this.socket?.emit(isTyping ? 'typing:start' : 'typing:stop', { threadId });
   }
+
+  on(event: string, listener: (...args: unknown[]) => void): () => void {
+    this.socket?.on(event, listener);
+    return () => {
+      this.socket?.off(event, listener);
+    };
+  }
 }
 
 export const socketService = new SocketService();

@@ -1,3 +1,4 @@
+import { useQuery, useQueryClient } from '@tanstack/react-query';
 import brandLogo from '../assets/givnpass-logo.webp';
 import { Image } from 'react-native';
 import React, { useEffect } from 'react';
@@ -10,6 +11,8 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated';
 import Svg, { Circle, Path, Defs, LinearGradient, Stop, Text as SvgText } from 'react-native-svg';
+import { notificationsRepository } from '../features/notifications/notificationsRepository';
+import { socketService } from '../services/socket/socketService';
 import { useAppStore } from '../store/appStore';
 import { radii, spacing, useTheme } from '../theme';
 
@@ -26,11 +29,25 @@ export function TopHeader({
   onRadarPress,
   onNotificationsPress,
   onLocationPress,
-  unreadNotifications = 0,
+  unreadNotifications,
 }: TopHeaderProps) {
   const t = useTheme();
+  const queryClient = useQueryClient();
   const selectedZone = useAppStore((s) => s.selectedZone);
   const radarAngle = useSharedValue(0);
+  const notificationsQuery = useQuery({
+    queryKey: ['notifications'],
+    queryFn: () => notificationsRepository.list(),
+    staleTime: 15_000,
+  });
+  const badgeCount = unreadNotifications ?? notificationsQuery.data?.unreadCount ?? 0;
+
+  useEffect(() => {
+    const off = socketService.on('notification:new', () => {
+      queryClient.invalidateQueries({ queryKey: ['notifications'] });
+    });
+    return off;
+  }, [queryClient]);
 
   useEffect(() => {
     radarAngle.value = withRepeat(
@@ -92,12 +109,18 @@ export function TopHeader({
           accessibilityLabel="Notifications"
           style={[styles.iconCircle, { backgroundColor: t.pill, borderColor: t.border }]}
         >
-          <Text style={{ fontSize: 15 }}>🔔</Text>
-          {unreadNotifications > 0 ? (
+          <Svg width={18} height={18} viewBox="0 0 24 24" fill="none">
+            <Path
+              d="M15 17H5.5C4.67 17 4.2 16.05 4.71 15.4L5.6 14.27C5.86 13.94 6 13.53 6 13.11V10C6 6.69 8.69 4 12 4C15.31 4 18 6.69 18 10V13.11C18 13.53 18.14 13.94 18.4 14.27L19.29 15.4C19.8 16.05 19.33 17 18.5 17H15ZM15 17C15 18.66 13.66 20 12 20C10.34 20 9 18.66 9 17"
+              stroke={badgeCount > 0 ? t.accent : t.text}
+              strokeWidth={1.9}
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </Svg>
+          {badgeCount > 0 ? (
             <View style={[styles.badge, { backgroundColor: t.rose }]}>
-              <Text style={styles.badgeText}>
-                {unreadNotifications > 9 ? '9+' : unreadNotifications}
-              </Text>
+              <Text style={styles.badgeText}>{badgeCount > 9 ? '9+' : badgeCount}</Text>
             </View>
           ) : null}
         </Pressable>
