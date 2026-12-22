@@ -129,4 +129,31 @@ router.post('/threads/:id/messages', authenticate, (req, res) => {
   return res.status(201).json({ message: msg });
 });
 
+router.delete('/threads/:id/messages/:messageId', authenticate, (req, res) => {
+  const thread = db.data.threads.find((t) => t.id === req.params.id);
+  if (!thread || !thread.participantIds.includes(req.user.id)) {
+    return res.status(404).json({ message: 'Conversation not found' });
+  }
+  const idx = thread.messages.findIndex((m) => m.id === req.params.messageId);
+  if (idx === -1) {
+    return res.status(404).json({ message: 'Message not found' });
+  }
+  const msg = thread.messages[idx];
+  if (msg.senderId !== req.user.id) {
+    return res.status(403).json({ message: 'You can only delete your own messages' });
+  }
+  thread.messages.splice(idx, 1);
+  db.save();
+
+  const io = req.app.get('io');
+  if (io) {
+    io.to(`thread:${thread.id}`).emit('message:deleted', {
+      threadId: thread.id,
+      messageId: req.params.messageId,
+    });
+  }
+
+  return res.json({ deleted: true, messageId: req.params.messageId });
+});
+
 module.exports = router;

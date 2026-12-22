@@ -37,4 +37,14 @@ export const messagingRepository = {
     );
     return res.data;
   },
+
+  async deleteMessage(
+    threadId: string,
+    messageId: string,
+  ): Promise<{ deleted: boolean; messageId: string }> {
+    const res = await api.delete<{ deleted: boolean; messageId: string }>(
+      `${ENDPOINTS.messaging.messages(threadId)}/${messageId}`,
+    );
+    return res.data;
+  },
 };

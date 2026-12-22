@@ -269,23 +269,46 @@ export function ChatThreadScreen({
                     </Text>
                   </View>
                 )}
-                <Reveal
-                  reduced={reduced}
-                  zoom={sticker}
-                  delay={index != null && index >= 0 ? 100 + index * 145 : 0}
-                  style={[
-                    styles.bubble,
-                    isMe
-                      ? [styles.meBubble]
-                      : [styles.themBubble, { backgroundColor: glass, borderColor: '#ffffff44' }],
-                    sticker && {
-                      backgroundColor: 'transparent',
-                      borderWidth: 0,
-                      paddingVertical: 0,
-                    },
-                    !!m.mediaUrl && { padding: 4, paddingHorizontal: 4, paddingVertical: 4 },
-                  ]}
+                <Pressable
+                  onLongPress={() => {
+                    if (!isMe) return;
+                    haptics.light();
+                    Alert.alert('Delete message?', 'Remove this message from the conversation?', [
+                      { text: 'Cancel', style: 'cancel' },
+                      {
+                        text: 'Delete',
+                        style: 'destructive',
+                        onPress: async () => {
+                          try {
+                            await messagingRepository.deleteMessage(threadId, m.id);
+                            await queryClient.invalidateQueries({ queryKey: ['thread', threadId] });
+                            await queryClient.invalidateQueries({ queryKey: ['threads'] });
+                          } catch {
+                            showToast('Could not delete message', 'error');
+                          }
+                        },
+                      },
+                    ]);
+                  }}
+                  delayLongPress={350}
                 >
+                  <Reveal
+                    reduced={reduced}
+                    zoom={sticker}
+                    delay={index != null && index >= 0 ? 100 + index * 145 : 0}
+                    style={[
+                      styles.bubble,
+                      isMe
+                        ? [styles.meBubble]
+                        : [styles.themBubble, { backgroundColor: glass, borderColor: '#ffffff44' }],
+                      sticker && {
+                        backgroundColor: 'transparent',
+                        borderWidth: 0,
+                        paddingVertical: 0,
+                      },
+                      !!m.mediaUrl && { padding: 4, paddingHorizontal: 4, paddingVertical: 4 },
+                    ]}
+                  >
                   {isMe && !sticker && (
                     <LinearGradient
                       colors={['#328bfc', '#1469ec']}
@@ -369,6 +392,7 @@ export function ChatThreadScreen({
                     {time} {isMe ? (readByOther ? '✓✓' : '✓') : ''}
                   </Text>
                 </Reveal>
+                </Pressable>
               </React.Fragment>
             );
           })}
