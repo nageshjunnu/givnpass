@@ -1,7 +1,9 @@
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import React, { useEffect } from 'react';
-import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
+import { ActivityIndicator, Image, StyleSheet, Text, View } from 'react-native';
+import brandLogo from '../assets/givnpass-logo.webp';
+import { AppTourModal } from '../components/AppTourModal';
 import { Button } from '../components/Button';
 import { ForgotPasswordScreen } from '../features/auth/ForgotPasswordScreen';
 import { LoginScreen } from '../features/auth/LoginScreen';
@@ -44,7 +46,13 @@ export function RootNavigator() {
 
   if (status === 'loading') {
     return (
-      <View style={[styles.center, { backgroundColor: t.bg }]}>
+      <View style={[styles.center, { backgroundColor: t.bg, gap: 16 }]}>
+        <Image
+          source={brandLogo}
+          style={{ width: 88, height: 88, borderRadius: 24 }}
+          resizeMode="cover"
+        />
+        <Text style={{ color: t.text, fontSize: 20, fontWeight: '800' }}>GivNpass</Text>
         <ActivityIndicator size="large" color={t.accent} />
       </View>
     );
@@ -82,19 +90,22 @@ export function RootNavigator() {
   }
 
   return (
-    <MainStack.Navigator screenOptions={{ headerShown: false }}>
-      <MainStack.Screen name="Home" component={HomeScreen} />
-      <MainStack.Screen name="Radar" component={RadarScreen} />
-      <MainStack.Screen name="Explore" component={ExploreScreen} />
-      <MainStack.Screen name="CreateSignal" component={CreateSignalScreen} />
-      <MainStack.Screen name="Drafts" component={DraftsScreen} />
-      <MainStack.Screen name="Messages" options={slide} component={MessagesScreen} />
-      <MainStack.Screen name="ChatThread" options={slide} component={ChatThreadScreen} />
-      <MainStack.Screen name="Profile" options={slide} component={ProfileScreen} />
-      <MainStack.Screen name="Wallet" component={WalletScreen} />
-      <MainStack.Screen name="Notifications" component={NotificationsScreen} />
-      <MainStack.Screen name="AdminConsole" component={AdminConsoleScreen} />
-    </MainStack.Navigator>
+    <>
+      <MainStack.Navigator screenOptions={{ headerShown: false }}>
+        <MainStack.Screen name="Home" component={HomeScreen} />
+        <MainStack.Screen name="Radar" component={RadarScreen} />
+        <MainStack.Screen name="Explore" component={ExploreScreen} />
+        <MainStack.Screen name="CreateSignal" component={CreateSignalScreen} />
+        <MainStack.Screen name="Drafts" component={DraftsScreen} />
+        <MainStack.Screen name="Messages" options={slide} component={MessagesScreen} />
+        <MainStack.Screen name="ChatThread" options={slide} component={ChatThreadScreen} />
+        <MainStack.Screen name="Profile" options={slide} component={ProfileScreen} />
+        <MainStack.Screen name="Wallet" component={WalletScreen} />
+        <MainStack.Screen name="Notifications" component={NotificationsScreen} />
+        <MainStack.Screen name="AdminConsole" component={AdminConsoleScreen} />
+      </MainStack.Navigator>
+      <AppTourModal />
+    </>
   );
 }
 
