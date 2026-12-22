@@ -55,11 +55,13 @@ async function sendSmsOtp(mobile, code) {
   }
 
   const twilioSid = process.env.TWILIO_ACCOUNT_SID;
+  const twilioKeySid = process.env.TWILIO_API_KEY_SID;
   const twilioToken = process.env.TWILIO_AUTH_TOKEN;
   const twilioFrom = process.env.TWILIO_FROM_NUMBER;
   if (twilioSid && twilioToken && twilioFrom) {
     try {
-      const auth = Buffer.from(`${twilioSid}:${twilioToken}`).toString('base64');
+      const authUser = twilioKeySid || twilioSid;
+      const auth = Buffer.from(`${authUser}:${twilioToken}`).toString('base64');
       const body = new URLSearchParams({
         To: `+91${mobile}`,
         From: twilioFrom,
