@@ -4,9 +4,9 @@
     "slug": "givnpass",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./src/assets/givnpass-logo.webp",
+    "icon": "./src/assets/givnpass-logo.png",
     "splash": {
-      "image": "./src/assets/givnpass-logo.webp",
+      "image": "./src/assets/givnpass-logo.png",
       "resizeMode": "contain",
       "backgroundColor": "#0F172A"
     },
@@ -26,7 +26,7 @@
     "android": {
       "package": "in.givnpass.app",
       "adaptiveIcon": {
-        "foregroundImage": "./src/assets/givnpass-logo.webp",
+        "foregroundImage": "./src/assets/givnpass-logo.png",
         "backgroundColor": "#4F46E5"
       },
       "permissions": [
